@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["micro-macro-splits-bench"],
+  "steps": [
+    {"name": "pick NELL-995", "actions": [{"click": "label[for=pick-NELL995]"}], "expect": [{"text": ["#sheet h3", "NELL-995"]}, {"text": ["#sheet", "does not match the paper"]}]},
+    {"name": "compare with FB13", "actions": [{"select": ["#pick-compare", "FB13"]}], "expect": [{"text": ["#compare-table", "FB13"]}]},
+    {"name": "open evidence", "actions": [{"click": "details:nth-of-type(3) summary"}], "expect": [{"visible": "#evidence"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "label[for=pick-BioKG]"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file} website/dist/data.json"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

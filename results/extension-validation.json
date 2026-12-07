@@ -1,0 +1,549 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/primary.json": "b28be5dd392b4a238347e6777eab3233bae2e1b75793cd8b0cf4f299d3e45a04",
+  "results/extension/progress.jsonl": "62c55bd60d6daf33b2f89ec87980fa067f340ef48e980c96e669cd5d0e9c7c32"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "margin and seeds as registered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort membership and order",
+   "ok": true,
+   "detail": "['FB13', 'FB15K', 'WN18', 'BioKG', 'Hetionet', 'NELL-995', 'YAGO3-10']"
+  },
+  {
+   "name": "FB13: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: n_test and pool",
+   "ok": true,
+   "detail": "n_test 23733, pool 345873"
+  },
+  {
+   "name": "FB13: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "47466 micro, 23953 macro, 1672 non-singleton"
+  },
+  {
+   "name": "FB13: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: official share",
+   "ok": true,
+   "detail": "0.069803"
+  },
+  {
+   "name": "FB13: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.065878"
+  },
+  {
+   "name": "FB13: closed form",
+   "ok": true,
+   "detail": "0.066042"
+  },
+  {
+   "name": "FB13: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB13: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "FB15K: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: n_test and pool",
+   "ok": true,
+   "detail": "n_test 59071, pool 592213"
+  },
+  {
+   "name": "FB15K: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "118142 micro, 67016 macro, 15920 non-singleton"
+  },
+  {
+   "name": "FB15K: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: official share",
+   "ok": true,
+   "detail": "0.237555"
+  },
+  {
+   "name": "FB15K: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.237203"
+  },
+  {
+   "name": "FB15K: closed form",
+   "ok": true,
+   "detail": "0.237360"
+  },
+  {
+   "name": "FB15K: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FB15K: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "WN18: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: n_test and pool",
+   "ok": true,
+   "detail": "n_test 5000, pool 151442"
+  },
+  {
+   "name": "WN18: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "10000 micro, 9028 macro, 496 non-singleton"
+  },
+  {
+   "name": "WN18: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: official share",
+   "ok": true,
+   "detail": "0.054940"
+  },
+  {
+   "name": "WN18: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.054394"
+  },
+  {
+   "name": "WN18: closed form",
+   "ok": true,
+   "detail": "0.054474"
+  },
+  {
+   "name": "WN18: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "WN18: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "BioKG: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: n_test and pool",
+   "ok": true,
+   "detail": "n_test 5170, pool 2067998"
+  },
+  {
+   "name": "BioKG: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "10340 micro, 6719 macro, 1965 non-singleton"
+  },
+  {
+   "name": "BioKG: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: official share",
+   "ok": true,
+   "detail": "0.292454"
+  },
+  {
+   "name": "BioKG: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.277795"
+  },
+  {
+   "name": "BioKG: closed form",
+   "ok": true,
+   "detail": "0.278809"
+  },
+  {
+   "name": "BioKG: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BioKG: classification",
+   "ok": true,
+   "detail": "above"
+  },
+  {
+   "name": "Hetionet: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: n_test and pool",
+   "ok": true,
+   "detail": "n_test 5625, pool 2250197"
+  },
+  {
+   "name": "Hetionet: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "11250 micro, 8251 macro, 1120 non-singleton"
+  },
+  {
+   "name": "Hetionet: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: official share",
+   "ok": true,
+   "detail": "0.135741"
+  },
+  {
+   "name": "Hetionet: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.134688"
+  },
+  {
+   "name": "Hetionet: closed form",
+   "ok": true,
+   "detail": "0.134749"
+  },
+  {
+   "name": "Hetionet: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hetionet: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "NELL-995: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: n_test and pool",
+   "ok": true,
+   "detail": "n_test 3992, pool 154213"
+  },
+  {
+   "name": "NELL-995: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "7984 micro, 4994 macro, 490 non-singleton"
+  },
+  {
+   "name": "NELL-995: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: official share",
+   "ok": true,
+   "detail": "0.098118"
+  },
+  {
+   "name": "NELL-995: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.101448"
+  },
+  {
+   "name": "NELL-995: closed form",
+   "ok": true,
+   "detail": "0.101287"
+  },
+  {
+   "name": "NELL-995: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "NELL-995: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "YAGO3-10: input hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: split header counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: n_test and pool",
+   "ok": true,
+   "detail": "n_test 5000, pool 1089040"
+  },
+  {
+   "name": "YAGO3-10: micro, macro, non-singleton",
+   "ok": true,
+   "detail": "10000 micro, 8560 macro, 775 non-singleton"
+  },
+  {
+   "name": "YAGO3-10: identities",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: official share",
+   "ok": true,
+   "detail": "0.090537"
+  },
+  {
+   "name": "YAGO3-10: null mean, sd, range, seeds",
+   "ok": true,
+   "detail": "mean 0.090837"
+  },
+  {
+   "name": "YAGO3-10: closed form",
+   "ok": true,
+   "detail": "0.090344"
+  },
+  {
+   "name": "YAGO3-10: delta_pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: Table 1 flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "YAGO3-10: classification",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "summary counts",
+   "ok": true,
+   "detail": "{\"equivalent\": 6, \"datasets\": 7, \"below\": 0, \"above\": 1, \"inconclusive\": 0, \"mechanism_ok\": 7, \"table1_match\": 6}"
+  },
+  {
+   "name": "progress log",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder rows (swap first two datasets)",
+   "rejected": true
+  },
+  {
+   "name": "score change (official share of WN18 plus 0.001)",
+   "rejected": true
+  },
+  {
+   "name": "null mean change (FB13 minus 0.0005)",
+   "rejected": true
+  },
+  {
+   "name": "count change (FB15K macro plus 1)",
+   "rejected": true
+  },
+  {
+   "name": "membership change (NELL-995 relabelled FB15K237)",
+   "rejected": true
+  },
+  {
+   "name": "membership change (drop YAGO3-10)",
+   "rejected": true
+  },
+  {
+   "name": "label flip (BioKG class, summary adjusted to match)",
+   "rejected": true
+  },
+  {
+   "name": "hash change (FB13 test sha256)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 6,
+  "summary": {
+   "equivalent": 6,
+   "datasets": 7,
+   "below": 0,
+   "above": 1,
+   "inconclusive": 0,
+   "mechanism_ok": 7,
+   "table1_match": 6
+  },
+  "per_dataset": {
+   "FB13": {
+    "class": "equivalent",
+    "official": 0.06980336492297416,
+    "null_mean": 0.0658782907477508,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   },
+   "FB15K": {
+    "class": "equivalent",
+    "official": 0.2375552106959532,
+    "null_mean": 0.23720289803183411,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   },
+   "WN18": {
+    "class": "equivalent",
+    "official": 0.05494018608772707,
+    "null_mean": 0.054393827312407786,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   },
+   "BioKG": {
+    "class": "above",
+    "official": 0.29245423426105077,
+    "null_mean": 0.2777954368553664,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   },
+   "Hetionet": {
+    "class": "equivalent",
+    "official": 0.13574112228820748,
+    "null_mean": 0.13468782908289006,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   },
+   "NELL-995": {
+    "class": "equivalent",
+    "official": 0.09811774128954746,
+    "null_mean": 0.10144772061108506,
+    "table1_match": false,
+    "test_triples_also_in_train": 0
+   },
+   "YAGO3-10": {
+    "class": "equivalent",
+    "official": 0.0905373831775701,
+    "null_mean": 0.09083705834631922,
+    "table1_match": true,
+    "test_triples_also_in_train": 0
+   }
+  }
+ },
+ "notes": "macro keys use answer sets; null sd accepted as sample or population sd; test_triples_also_in_train is reported, not judged"
+}

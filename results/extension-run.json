@@ -1,0 +1,15 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c <prt.integrity.run_with_receipt([python3, scripts/run_extension.py], results/extension/receipts/receipt-extension.json.gz, timeout=3000, inputs=21 split files)>",
+ "started": "2026-12-02T08:39:17+0530",
+ "finished": "2026-12-02T08:39:29+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/primary.json",
+  "results/extension/progress.jsonl",
+  "results/extension/receipts/receipt-extension.json.gz",
+  "results/extension/runner-extension-run.json"
+ ],
+ "receipts": 1,
+ "note": "the sealed runner wrote a minimal extension-run.json; its first version is kept unchanged at results/extension/runner-extension-run.json and this record adds the command, times and receipt count"
+}

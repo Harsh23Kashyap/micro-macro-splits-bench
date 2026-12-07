@@ -1,0 +1,97 @@
+{
+ "paper": {
+  "title": "Micro vs. Macro Averaging for Link Prediction Evaluation in Knowledge Graphs",
+  "version": "DOI 10.1145/3799682.3840137 (CIKM 2026 version of record)",
+  "url": "https://doi.org/10.1145/3799682.3840137",
+  "pdf_sha256": "868e791a0689dba1d70966776b12da197eb2fedc3a410c23075f1181d2497b4c"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction (with Related work and Outline)",
+  "2 Link prediction evaluation",
+  "3 Analysis of the benchmarking datasets (Table 1, Figures 5 and 6)",
+  "4 Analysis of link prediction (text and Figures 7 to 10 captions and printed micro values)",
+  "5 Discussion",
+  "6 Conclusions and future work"
+ ],
+ "pages_total": 8,
+ "pages_read": 6,
+ "pages_skimmed": 2,
+ "figures_total": 11,
+ "figures_inspected": [
+  "Figure 1 (text)",
+  "Figure 2 (text)",
+  "Figure 3 (page image)",
+  "Figure 4 (page image)",
+  "Table 1 (page image and text)",
+  "Figure 5 (page image)",
+  "Figure 6 (text only: axes and panel labels)",
+  "Figure 7 (text: printed cell values)",
+  "Figure 8 (text: printed cell values)",
+  "Figure 9 (text: printed cell values)",
+  "Figure 10 (text: axis labels only)"
+ ],
+ "code": {
+  "repo": "https://github.com/crrivero/cikm26",
+  "commit": "b0cae5fb679cf7627d269abe5ba140d29aeed649",
+  "license": "none (no LICENSE file); private reading only",
+  "files_read": [
+   {
+    "path": "goal/AnalyzeMicroVsMacro.py",
+    "lines": 347
+   },
+   {
+    "path": "goal/DataLoader.py",
+    "lines": 105
+   },
+   {
+    "path": "goal/DatasetUtils.py",
+    "lines": 31
+   },
+   {
+    "path": "README.md",
+    "lines": 14
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "goal/main.py",
+   "reason": "rank computation over pre-trained models for Figures 7 to 10; not on the reproduced path"
+  },
+  {
+   "path": "goal/TripleManager.py",
+   "reason": "used by main.py only"
+  },
+  {
+   "path": "goal/ProcessMeasurements.py",
+   "reason": "metric post-processing for Figures 7 to 10"
+  },
+  {
+   "path": "goal/GetMacroMicroTables.py",
+   "reason": "table formatting for model metrics"
+  },
+  {
+   "path": "goal/GetMacroMicroHeatmaps.py",
+   "reason": "plotting"
+  },
+  {
+   "path": "goal/GetRBPPlots.py",
+   "reason": "plotting"
+  },
+  {
+   "path": "goal/CompatibleRelationsGenerator.py",
+   "reason": "not on the Table 1 path"
+  },
+  {
+   "path": "pages 7 and 8 (references)",
+   "reason": "skimmed"
+  }
+ ],
+ "open_questions": [
+  "AnalyzeMicroVsMacro.py reads a file named 0_test2id.txt (0_resplit_test2id.txt for NELL-995); the public dataset folders checked (FB15K237, WN18RR) hold test2id.txt and new_test2id.txt but no 0_test file. test2id.txt reproduced Table 1 exactly for FB15K-237 and WN18RR; which file matches for the other seven datasets is unchecked.",
+  "Figure 7 and Figure 8 micro panels print identical values, consistent with the paper's statement that RR and AP coincide under micro averaging; the delta panels were not legible in text extraction.",
+  "Size and license of the Google Drive rank files (Ranks_TopBottom) are unchecked."
+ ]
+}

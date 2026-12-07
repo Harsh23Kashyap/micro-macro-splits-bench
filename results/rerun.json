@@ -1,0 +1,30 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv, Python 3.13.14, from uv.lock), no new build; python -B, PYTHONDONTWRITEBYTECODE=1, empty PYTHONPYCACHEPREFIX",
+ "commands": [
+  "./rerun/rerun_extension.py"
+ ],
+ "started": "2026-12-02T08:42:40+0530",
+ "finished": "2026-12-02T08:42:51+0530",
+ "output_dir": "results/rerun",
+ "inputs": {
+  "results/extension/primary.json": "b28be5dd392b4a238347e6777eab3233bae2e1b75793cd8b0cf4f299d3e45a04"
+ },
+ "outputs": {
+  "results/rerun/primary.json": "62fcf112d36cbcfd3ed42cbc77f2fc1a34ecb3cc99bd8a682f4d0073844ec9da"
+ },
+ "compared": [
+  "margin",
+  "seeds",
+  "summary.*",
+  "rows[*].* (dataset, n_test, pool, table1_match, counts, official, null, analytic, delta_pp, mechanism_ok, class, input_sha256)"
+ ],
+ "excluded_fields": [
+  "rows[*].seconds"
+ ],
+ "tolerances": {
+  "all compared fields": "exact (difference 0), PROTOCOL.md Rerun tolerance"
+ },
+ "matched": true,
+ "differences": []
+}

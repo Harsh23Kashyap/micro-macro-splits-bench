@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Multi-answer queries in link prediction test splits</title>
+  <meta name="description" content="A recount of the query counts in Micro vs. Macro Averaging for Link Prediction Evaluation in Knowledge Graphs, and a test of whether each official test split holds the share of multi-answer queries a random split would.">
+  <script type="module" crossorigin src="/micro-macro-splits-bench/assets/main-gUPDfVTN.js"></script>
+  <link rel="stylesheet" crossorigin href="/micro-macro-splits-bench/assets/main-1F972CZR.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="masthead-title">Multi-answer queries in link prediction test splits</p>
+    <p class="masthead-meta">An independent study of Klecan and Rivero, CIKM</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="question">
+        <div class="lead-text">
+          <h1 id="question">Do benchmark test splits hold the multi-answer queries a random split would?</h1>
+          <p class="paper-line">Klecan and Rivero show that many link prediction queries have more than one correct answer, and that this changes scores when results are averaged per unique query (macro) instead of per test triple (micro).</p>
+          <p class="finding" id="finding"></p>
+          <p class="control" id="control"></p>
+          <p class="example" id="example"></p>
+          <p class="actions"><a class="button primary" href="#bench" id="open-example">Open the BioKG split</a></p>
+        </div>
+        <figure class="strip-figure" aria-labelledby="strip-caption">
+          <figcaption id="strip-caption">Official split against 50 random resplits, by benchmark. Position is the official share minus the resplit mean, in percentage points; the bracket is the 1 point margin.</figcaption>
+          <div class="strip-wrap scroll-region" id="strip" role="region" aria-label="Draw strip, scrolls sideways on narrow screens" tabindex="0"></div>
+          <div class="strip-controls">
+            <button type="button" id="play" class="button secondary">Draw the lanes in order</button>
+            <button type="button" id="pause" class="button secondary" hidden>Pause</button>
+            <span id="playstate" class="playstate" aria-live="polite">ready</span>
+          </div>
+          <ul class="legend" aria-label="Legend">
+            <li><svg width="16" height="16" aria-hidden="true"><path d="M8 2 L14 8 L8 14 L2 8 Z" class="mark-official"/></svg> official test split</li>
+            <li><svg width="22" height="12" aria-hidden="true"><rect x="1" y="2" width="20" height="8" class="mark-range"/></svg> range of 50 resplits</li>
+            <li><svg width="10" height="16" aria-hidden="true"><line x1="5" y1="1" x2="5" y2="15" class="mark-mean"/></svg> resplit mean</li>
+          </ul>
+        </figure>
+      </section>
+
+      <section class="half" aria-labelledby="paper-h">
+        <h2 id="paper-h">The paper</h2>
+        <div class="half-grid">
+          <div>
+            <h3>What it set out to do</h3>
+            <p>Link prediction is usually scored per test triple: each triple (head, relation, tail) becomes two queries, one asking for the tail and one for the head, and every query counts once. The paper asks what changes when triples that share a query are grouped, so that one query carries all of its correct answers.</p>
+          </div>
+          <div>
+            <h3>Its method in plain terms</h3>
+            <p>Micro averaging keeps one query per triple and direction. Macro averaging keeps one query per unique (head, relation, ?) or (?, relation, tail) key, with the set of answers it has in the test file. A macro query with more than one answer is non-singleton. The paper counts both kinds on its benchmarks (Table 1) and then compares model scores under the two averages.</p>
+          </div>
+          <div>
+            <h3>What we reproduced and how close we came</h3>
+            <p id="repro"></p>
+            <p id="repro-miss"></p>
+            <p class="note">The model score comparisons (Figures 7 to 10 of the paper) were not reproduced: they need the authors' rank files, which were not downloaded.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="half" aria-labelledby="ours-h">
+        <h2 id="ours-h">Our resplit test</h2>
+        <div class="half-grid">
+          <div>
+            <h3>The extension</h3>
+            <p>For each evaluation benchmark we pooled train, validation and test triples and drew a new test set of the official size, uniformly at random, with 50 fixed seeds. If the non-singleton share of the official split sits within 1 percentage point of the resplit mean, the share follows from the graph and the test size; if not, the way that benchmark's test set was built shapes its macro evaluation.</p>
+          </div>
+          <div>
+            <h3>Its result on the seven evaluation benchmarks</h3>
+            <p id="ext-result"></p>
+            <p id="ext-fb13"></p>
+            <p id="ext-check"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bench" id="bench" aria-labelledby="bench-h" tabindex="-1">
+        <h2 id="bench-h">Split bench</h2>
+        <p class="bench-intro">Pick a benchmark to see the counts behind its lane, pick a second one to set beside it, and download the pair as a split card. The card carries the data hash and claim ids, and tools/check_export.py in the site source checks it.</p>
+        <div class="bench-grid">
+          <fieldset class="picker">
+            <legend>Benchmark</legend>
+            <div id="pick-main" class="pick-list"></div>
+          </fieldset>
+          <div class="sheet" id="sheet" aria-live="polite"></div>
+          <div class="compare">
+            <label for="pick-compare">Compare with</label>
+            <select id="pick-compare"></select>
+            <div id="compare-table" class="scroll-region" role="region" aria-label="Comparison of two splits" tabindex="0"></div>
+            <p class="actions"><button type="button" id="export" class="button primary">Download split card</button></p>
+            <p id="export-note" class="note" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="more" aria-labelledby="more-h">
+        <h2 id="more-h">Methods, limits and sources</h2>
+        <details>
+          <summary>Methods</summary>
+          <p>Counts come from the published split files of each benchmark. A macro query is a unique (head, relation, ?) or (?, relation, tail) key in the test file; it is non-singleton when it has more than one answer there. The resplit pools every triple of train, validation and test and samples the official test size without replacement, seeds fixed before the run. The protocol, the margin and the classification rule were sealed before the evaluation datasets were read. A closed-form hypergeometric expectation was computed beside the 50 draws as a check on the sampling.</p>
+          <p id="mech"></p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <ul id="limits"></ul>
+        </details>
+        <details>
+          <summary>Evidence table</summary>
+          <div class="scroll-region" role="region" aria-label="Evidence table for all seven benchmarks" tabindex="0">
+            <table id="evidence"></table>
+          </div>
+          <p id="checks"></p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: Lydia Klecan and Carlos R. Rivero, Micro vs. Macro Averaging for Link Prediction Evaluation in Knowledge Graphs, CIKM, <a href="https://doi.org/10.1145/3799682.3840137">doi.org/10.1145/3799682.3840137</a>, CC BY 4.0.</li>
+            <li>Split files: the Datasets folder of <a href="https://github.com/nari97/AugmentedKGE">github.com/nari97/AugmentedKGE</a>. The repository has no license file, so the splits are not copied here; this site carries only counts.</li>
+            <li>The authors' analysis code (<a href="https://github.com/crrivero/cikm26">github.com/crrivero/cikm26</a>) has no license file; the counting was written fresh and none of it is copied.</li>
+            <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Micro vs. Macro Averaging for Link Prediction Evaluation in Knowledge Graphs; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/micro-macro-splits-bench">Source and supplied research evidence</a></p></body>
+</html>

@@ -1,0 +1,5 @@
+# Structural numbers: figure label, DOI and license version, not results
+10
+10.1145
+3799682.3840137
+4.0

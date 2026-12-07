@@ -1,0 +1,7 @@
+{"dataset": "FB13", "class": "equivalent", "seconds": 1.23}
+{"dataset": "FB15K", "class": "equivalent", "seconds": 3.68}
+{"dataset": "WN18", "class": "equivalent", "seconds": 0.32}
+{"dataset": "BioKG", "class": "above", "seconds": 2.14}
+{"dataset": "Hetionet", "class": "equivalent", "seconds": 2.49}
+{"dataset": "NELL-995", "class": "equivalent", "seconds": 0.26}
+{"dataset": "YAGO3-10", "class": "equivalent", "seconds": 1.54}

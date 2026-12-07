@@ -1,0 +1,335 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 6 of 7 evaluation datasets the official test split's non-singleton share is within 1 percentage point of the mean of 50 uniform random resplits of the same pool at the same test size.",
+   "display_values": [
+    "6",
+    "7",
+    "1",
+    "50"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The one exception is BioKG: 29.25% official (1,965 of 6,719 macro queries) against a resplit mean of 27.78% (range 26.83% to 28.94% over 50 seeds), a difference of 1.47 points.",
+   "display_values": [
+    "29.25%",
+    "1,965",
+    "6,719",
+    "27.78%",
+    "26.83%",
+    "28.94%",
+    "50",
+    "1.47"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "H2 needed at least 2 of 7 datasets outside the margin, so it is not supported.",
+   "display_values": [
+    "2",
+    "7"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A closed-form hypergeometric expectation agreed with the resplit mean within 0.3 points on 7 of 7 datasets (largest gap 0.10 points, on BioKG).",
+   "display_values": [
+    "0.3",
+    "7",
+    "0.10"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "FB13 is classed equivalent (difference 0.39 points, under the 1 point margin), but its official share of 6.98% lies above all 50 resplits (maximum 6.78%).",
+   "display_values": [
+    "0.39",
+    "1",
+    "6.98%",
+    "50",
+    "6.78%"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The Table 1 counts recounted from the public split files match the paper exactly on 8 of 9 datasets.",
+   "display_values": [
+    "1",
+    "8",
+    "9"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "NELL-995 did not match Table 1: the published test2id.txt gives 154,213 triples, 7,984 micro and 4,994 macro queries; the paper reports 139,874, 4,536 and 3,012.",
+   "display_values": [
+    "1",
+    "154,213",
+    "7,984",
+    "4,994",
+    "139,874",
+    "4,536",
+    "3,012"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A separately written validator recomputed every result from the raw split files and passed 88 of 88 checks, and rejected 8 of 8 planted corruptions.",
+   "display_values": [
+    "88",
+    "8"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun reproduced every count, share and classification with 0 differences.",
+   "display_values": [
+    "0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "No model was trained or scored, so this says nothing about whether model scores change under resplitting.",
+   "display_values": []
+  },
+  {
+   "id": "T1",
+   "text": "FB13: official 6.98% (1,672 of 23,953), resplit mean 6.59% (6.37% to 6.78%), difference 0.39 points, equivalent.",
+   "display_values": [
+    "6.98%",
+    "1,672",
+    "23,953",
+    "6.59%",
+    "6.37%",
+    "6.78%",
+    "0.39"
+   ]
+  },
+  {
+   "id": "T2",
+   "text": "FB15K: official 23.76% (15,920 of 67,016), resplit mean 23.72% (23.37% to 24.02%), difference 0.04 points, equivalent.",
+   "display_values": [
+    "23.76%",
+    "15,920",
+    "67,016",
+    "23.72%",
+    "23.37%",
+    "24.02%",
+    "0.04"
+   ]
+  },
+  {
+   "id": "T3",
+   "text": "WN18: official 5.49% (496 of 9,028), resplit mean 5.44% (4.99% to 5.91%), difference 0.05 points, equivalent.",
+   "display_values": [
+    "5.49%",
+    "496",
+    "9,028",
+    "5.44%",
+    "4.99%",
+    "5.91%",
+    "0.05"
+   ]
+  },
+  {
+   "id": "T4",
+   "text": "BioKG: official 29.25% (1,965 of 6,719), resplit mean 27.78% (26.83% to 28.94%), difference 1.47 points, above.",
+   "display_values": [
+    "29.25%",
+    "1,965",
+    "6,719",
+    "27.78%",
+    "26.83%",
+    "28.94%",
+    "1.47"
+   ]
+  },
+  {
+   "id": "T5",
+   "text": "Hetionet: official 13.57% (1,120 of 8,251), resplit mean 13.47% (12.60% to 14.05%), difference 0.11 points, equivalent.",
+   "display_values": [
+    "13.57%",
+    "1,120",
+    "8,251",
+    "13.47%",
+    "12.60%",
+    "14.05%",
+    "0.11"
+   ]
+  },
+  {
+   "id": "T6",
+   "text": "NELL-995: official 9.81% (490 of 4,994), resplit mean 10.14% (9.54% to 10.75%), difference -0.33 points, equivalent.",
+   "display_values": [
+    "9.81%",
+    "490",
+    "4,994",
+    "10.14%",
+    "9.54%",
+    "10.75%",
+    "-0.33"
+   ]
+  },
+  {
+   "id": "T7",
+   "text": "YAGO3-10: official 9.05% (775 of 8,560), resplit mean 9.08% (8.42% to 9.59%), difference -0.03 points, equivalent.",
+   "display_values": [
+    "9.05%",
+    "775",
+    "8,560",
+    "9.08%",
+    "8.42%",
+    "9.59%",
+    "-0.03"
+   ]
+  }
+ ],
+ "source_sha256": "b28be5dd392b4a238347e6777eab3233bae2e1b75793cd8b0cf4f299d3e45a04",
+ "splits": [
+  {
+   "name": "FB13",
+   "claim_id": "T1",
+   "official": 0.06980336492297416,
+   "null_mean": 0.0658782907477508,
+   "null_min": 0.06366950182260024,
+   "null_max": 0.0677635927227189,
+   "delta_pp": 0.3925074175223364,
+   "class": "equivalent",
+   "table1_match": true,
+   "shown": {
+    "official": "6.98%",
+    "non_singleton": "1,672",
+    "macro": "23,953",
+    "null_mean": "6.59%",
+    "null_min": "6.37%",
+    "null_max": "6.78%",
+    "delta": "0.39"
+   }
+  },
+  {
+   "name": "FB15K",
+   "claim_id": "T2",
+   "official": 0.2375552106959532,
+   "null_mean": 0.23720289803183411,
+   "null_min": 0.23370257382341617,
+   "null_max": 0.2401722565306458,
+   "delta_pp": 0.03523126641190866,
+   "class": "equivalent",
+   "table1_match": true,
+   "shown": {
+    "official": "23.76%",
+    "non_singleton": "15,920",
+    "macro": "67,016",
+    "null_mean": "23.72%",
+    "null_min": "23.37%",
+    "null_max": "24.02%",
+    "delta": "0.04"
+   }
+  },
+  {
+   "name": "WN18",
+   "claim_id": "T3",
+   "official": 0.05494018608772707,
+   "null_mean": 0.054393827312407786,
+   "null_min": 0.04991166077738516,
+   "null_max": 0.059144575629316104,
+   "delta_pp": 0.05463587753192847,
+   "class": "equivalent",
+   "table1_match": true,
+   "shown": {
+    "official": "5.49%",
+    "non_singleton": "496",
+    "macro": "9,028",
+    "null_mean": "5.44%",
+    "null_min": "4.99%",
+    "null_max": "5.91%",
+    "delta": "0.05"
+   }
+  },
+  {
+   "name": "BioKG",
+   "claim_id": "T4",
+   "official": 0.29245423426105077,
+   "null_mean": 0.2777954368553664,
+   "null_min": 0.26828219099512474,
+   "null_max": 0.28939529341674114,
+   "delta_pp": 1.4658797405684376,
+   "class": "above",
+   "table1_match": true,
+   "shown": {
+    "official": "29.25%",
+    "non_singleton": "1,965",
+    "macro": "6,719",
+    "null_mean": "27.78%",
+    "null_min": "26.83%",
+    "null_max": "28.94%",
+    "delta": "1.47"
+   }
+  },
+  {
+   "name": "Hetionet",
+   "claim_id": "T5",
+   "official": 0.13574112228820748,
+   "null_mean": 0.13468782908289006,
+   "null_min": 0.12596153846153846,
+   "null_max": 0.1405189136760427,
+   "delta_pp": 0.10532932053174127,
+   "class": "equivalent",
+   "table1_match": true,
+   "shown": {
+    "official": "13.57%",
+    "non_singleton": "1,120",
+    "macro": "8,251",
+    "null_mean": "13.47%",
+    "null_min": "12.60%",
+    "null_max": "14.05%",
+    "delta": "0.11"
+   }
+  },
+  {
+   "name": "NELL-995",
+   "claim_id": "T6",
+   "official": 0.09811774128954746,
+   "null_mean": 0.10144772061108506,
+   "null_min": 0.09537904949843776,
+   "null_max": 0.1074983410749834,
+   "delta_pp": -0.3329979321537599,
+   "class": "equivalent",
+   "table1_match": false,
+   "shown": {
+    "official": "9.81%",
+    "non_singleton": "490",
+    "macro": "4,994",
+    "null_mean": "10.14%",
+    "null_min": "9.54%",
+    "null_max": "10.75%",
+    "delta": "-0.33"
+   }
+  },
+  {
+   "name": "YAGO3-10",
+   "claim_id": "T7",
+   "official": 0.0905373831775701,
+   "null_mean": 0.09083705834631922,
+   "null_min": 0.08417861723213245,
+   "null_max": 0.09585492227979274,
+   "delta_pp": -0.029967516874912503,
+   "class": "equivalent",
+   "table1_match": true,
+   "shown": {
+    "official": "9.05%",
+    "non_singleton": "775",
+    "macro": "8,560",
+    "null_mean": "9.08%",
+    "null_min": "8.42%",
+    "null_max": "9.59%",
+    "delta": "-0.03"
+   }
+  }
+ ],
+ "data_sha256": "df28d1f67ddbf78dd4f7efd7cf0c79c3666e06d76ee2ecb53911dbc71fe8e84a"
+}
