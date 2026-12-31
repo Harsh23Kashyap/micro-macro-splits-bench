@@ -2,6 +2,9 @@
 
 An independent study of "Micro vs. Macro Averaging for Link Prediction Evaluation in Knowledge Graphs" (Lydia Klecan and Carlos R. Rivero, CIKM 2026, https://doi.org/10.1145/3799682.3840137, CC BY 4.0); not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/micro-macro-splits-bench/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/micro-macro-splits-bench)
+
 ## Question
 
 The paper's Table 1 reports, for nine link prediction benchmarks, how many macro queries in the test split have more than one correct answer (the non-singleton share, 5% to 29%). This study asks whether each official test split's share is what a uniform random split of the same size would give.
