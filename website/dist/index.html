@@ -25,11 +25,14 @@
       <section class="lead" aria-labelledby="question">
         <div class="lead-text">
           <h1 id="question">Do official test splits contain as many multiple-answer queries as random splits?</h1>
-          <p class="paper-line">Klecan and Rivero show that many link prediction queries have more than one correct answer, and that this changes scores when results are averaged per unique query (macro) instead of per test triple (micro).</p>
-          <p class="finding" id="finding"></p>
-          <p class="control" id="control"></p>
-          <p class="example" id="example"></p>
-          <p class="actions"><a class="button primary" href="#bench" id="open-example">Open the BioKG split</a></p>
+          <p class="finding">The official split was within one percentage point of the random-split average on <strong>six of seven benchmarks</strong>. BioKG was the exception: <strong>29.25% versus 27.78%</strong> of queries had multiple correct answers.</p>
+          <p class="actions"><a class="button primary" href="#bench" id="open-example">Compare the official BioKG split with random splits</a></p>
+          <details>
+            <summary>See the resampling setup and BioKG range</summary>
+            <p id="finding"></p>
+            <p id="control"></p>
+            <p id="example"></p>
+          </details>
         </div>
         <figure class="strip-figure" aria-labelledby="strip-caption">
           <figcaption id="strip-caption">Official split against 50 random resplits, by benchmark. Position is the official share minus the resplit mean, in percentage points; the bracket is the 1 point margin.</figcaption>
